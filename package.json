@@ -1,14 +1,13 @@
 {
-  "name": "cg-telescope-img-scroll-animation",
+  "name": "telescope-scroll-animation",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Scroll-driven landing page animation built with Vite, GSAP, and Lenis",
+  "license": "MIT",
   "scripts": {
-    "dev": "vite"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
     "gsap": "^3.13.0",
     "lenis": "^1.3.8",

@@ -1,19 +1,12 @@
 # telescope-scroll-animation
 
-A scroll-driven landing page animation built with Vite, GSAP, and Lenis.
+Scroll-driven landing page animation built with Vite, GSAP, and Lenis. Scrolling
+zooms through layered image masks while the header text reveals word by word
+(ScrollTrigger + SplitText, smooth-scrolled with Lenis).
 
-## Tech Stack
+## Running
 
-- HTML5
-- CSS3
-- JavaScript (ES Modules)
-- Vite
-- GSAP (ScrollTrigger, SplitText)
-- Lenis
-
-## Run Locally
-
-1. Install dependencies:
-   npm install
-2. Start dev server:
-   npm run dev
+```bash
+npm install
+npm run dev
+```
